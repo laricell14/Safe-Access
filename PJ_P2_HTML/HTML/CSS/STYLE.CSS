@@ -76,7 +76,7 @@ h2,
   margin: 0 auto;
   box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
   border-radius: 8px;
-  padding: 10px;
+  padding: 10px 10px 1px 10px;
   background-color: #2a2a2a;
   aspect-ratio: 16 / 9; 
   display: flex;
@@ -197,38 +197,35 @@ ul li::marker {
 .neon-box img {
   width: 100%;
   height: auto;
+  padding: 10px;
+  margin: 0 auto;
+  background-color: #2a2a2a;
   border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%; 
-  box-shadow: 0 0 8px #fff, 0 0 12px #fff, 0 0 16px #fff; 
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15); 
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-
-/* Efeito hover mais sutil */
-.neon-box img:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 12px #fff, 0 0 20px #fff, 0 0 30px #fff;
-}
-
 /* --- Fim: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
 
 /* --- Início: Seção Produto (Como Funciona) --- */
 /* Caixa de imagem com tamanho relativo ao conteúdo e visual suave */
 #produto-info figure {
-  margin: 2rem auto 0 auto;
-  padding: 1rem;
-  background-color: rgba(128, 0, 128, 0.1);
-  border-radius: 10px;
-  box-shadow: 0 0 15px rgba(153, 50, 204, 0.2);
+  margin: 25px auto 0 auto;
+  padding: 10px;
+  background-color: #2a2a2a ;
+  border-radius: 8px;
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
   display: inline-block;
   max-width: 100%;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Imagem responsiva com ajuste automático */
 #produto-info figure img {
   width: 100%;
   height: auto;
-  max-width: 400px; /* Limite opcional para desktop */
+  max-width: 400px;
   border-radius: 8px;
-  box-shadow: 0 0 10px rgba(153, 50, 204, 0.5);
   display: block;
   margin: 0 auto;
 }
