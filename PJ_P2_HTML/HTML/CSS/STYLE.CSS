@@ -14,12 +14,14 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+
 }
 /* --- Fim: Estilos Globais da Página --- */
 
 /* --- Início: Estilos do Header (Cabeçalho) e Footer (Rodapé) --- */
 header .navbar {
   background-color: #6a5acd !important; 
+  
 }
 
 main {
@@ -100,17 +102,36 @@ h2,
 }
 
 /* --- Início: Seção Frase de Impacto (abaixo do carrossel) */
-#frase-impacto {
+#alimhamento {
   margin-top: 3rem;
   margin-bottom: 3rem;
   text-align: center;
-  font-size: 1.25rem; /* Aumenta a fonte */
+  font-size: 1.25rem; 
   line-height: 1.6;
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
   padding: 0 1rem;
 }
+
+#alinhar{
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-size: 1.25rem; 
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+
+}
+
+#alinhar h2 {
+  padding-top: 10px;
+  margin-top: 20px;
+}
+
 /* --- Fim: Seção Frase de Impacto (abaixo do carrossel) */
 /* --- Fim: Seção Home (Carrossel) --- */
 
@@ -204,6 +225,8 @@ ul li::marker {
   box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15); 
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+
 /* --- Fim: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
 
 /* --- Início: Seção Produto (Como Funciona) --- */
