@@ -1,4 +1,6 @@
-/* Correção para evitar espaço vazio à direita */
+/* Larissa de Almeida */
+/* Jessica Gomes */
+
 /* --- Início: Estilos Globais da Página --- */
 html,
 body {
@@ -83,6 +85,7 @@ h2,
   aspect-ratio: 16 / 9; 
   display: flex;
   align-items: center;
+  margin-bottom: 7%;
   justify-content: center;
 }
 
@@ -104,7 +107,6 @@ h2,
 /* --- Início: Seção Frase de Impacto (abaixo do carrossel) */
 #alimhamento {
   margin-top: 3rem;
-  margin-bottom: 3rem;
   text-align: center;
   font-size: 1.25rem; 
   line-height: 1.6;
@@ -112,11 +114,11 @@ h2,
   margin-left: auto;
   margin-right: auto;
   padding: 0 1rem;
+  margin-bottom: 7%;
 }
 
 #alinhar{
-  margin-top: 3rem;
-  margin-bottom: 3rem;
+  margin-top: 7%;
   text-align: center;
   font-size: 1.25rem; 
   line-height: 1.6;
@@ -124,12 +126,14 @@ h2,
   margin-left: auto;
   margin-right: auto;
   padding: 0 1rem;
+  margin-bottom: 7%;
 
 }
 
 #alinhar h2 {
   padding-top: 10px;
-  margin-top: 20px;
+  margin-top: 7%;
+  margin-bottom: 7%;
 }
 
 /* --- Fim: Seção Frase de Impacto (abaixo do carrossel) */
@@ -241,6 +245,7 @@ ul li::marker {
   max-width: 100%;
   align-items: center;
   justify-content: center;
+  margin-bottom: 7%;
 }
 
 /* Imagem responsiva com ajuste automático */

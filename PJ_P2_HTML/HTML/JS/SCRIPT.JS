@@ -1,3 +1,6 @@
+//Larissa de Almeida
+//Jessica Gomes
+
 // Menu hamburguer
 const menuButton = document.getElementById('menu-button');
 const menu = document.getElementById('menu');
