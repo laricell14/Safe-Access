@@ -1,0 +1,269 @@
+/* Larissa de Almeida */
+/* Jessica Gomes */
+
+/* --- Início: Estilos Globais da Página --- */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/*Pagina toda*/
+body {
+  font-family: "Quicksand", sans-serif;
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+}
+/* --- Fim: Estilos Globais da Página --- */
+
+/* --- Início: Estilos do Header (Cabeçalho) e Footer (Rodapé) --- */
+header .navbar {
+  background-color: #6a5acd !important; 
+  
+}
+
+main {
+  flex: 1;
+}
+
+footer{
+  background-color: #6a5acd !important; 
+}
+/* --- Fim: Estilos do Header (Cabeçalho) e Footer (Rodapé) --- */
+
+
+/* --- Início: Estilos da Barra de Navegação (Navbar) --- */
+/* Início: Estilos do Botão "Menu Hambúrguer" (Navbar Toggler) */
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 0.9)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+/* Fim: Estilos do Botão "Menu Hambúrguer" (Navbar Toggler) */
+
+
+/* Início: Estilos para o Logo/Marca (Navbar Brand) */
+/* Corrige cor do link navbar-brand para branco e hover roxo suave */
+.navbar-brand {
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #d8b6ff !important;
+  text-decoration: none;
+}
+/* Fim: Estilos para o Logo/Marca (Navbar Brand) */
+
+/* Início: Espaçamento de letras para Títulos e Links de Navegação */
+h2,
+.nav-link,
+.navbar-brand {
+  letter-spacing: 0.12em;
+}
+/* Fim: Espaçamento de letras para Títulos e Links de Navegação */
+/* --- Fim: Estilos da Barra de Navegação (Navbar) --- */
+
+
+/* --- Início: Seção Home (Carrossel) --- */
+/* Caixa do carousel com sombra e luz neon fraca e responsiva */
+#carouselBox {
+  max-width: 960px; 
+  width: 90%;
+  margin: 0 auto;
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 10px 10px 1px 10px;
+  background-color: #2a2a2a;
+  aspect-ratio: 16 / 9; 
+  display: flex;
+  align-items: center;
+  margin-bottom: 7%;
+  justify-content: center;
+}
+
+/* Carousel imagens padronizadas, centralizadas e com object-fit para evitar distorção */
+.carousel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  border-radius: 8px;
+  display: block;
+}
+
+/* Ajuste: legenda do carrossel com cor cinza escuro para melhor leitura */
+.carousel-caption {
+  color: #555555 !important;
+  text-shadow: none !important;
+}
+
+/* --- Início: Seção Frase de Impacto (abaixo do carrossel) */
+#alimhamento {
+  margin-top: 3rem;
+  text-align: center;
+  font-size: 1.25rem; 
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+  margin-bottom: 7%;
+}
+
+#alinhar{
+  margin-top: 7%;
+  text-align: center;
+  font-size: 1.25rem; 
+  line-height: 1.6;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+  margin-bottom: 7%;
+
+}
+
+#alinhar h2 {
+  padding-top: 10px;
+  margin-top: 7%;
+  margin-bottom: 7%;
+}
+
+/* --- Fim: Seção Frase de Impacto (abaixo do carrossel) */
+/* --- Fim: Seção Home (Carrossel) --- */
+
+
+/* --- Início: Seção Contato (Formulário) --- */
+/* Caixa do formulário com mesma estética do carousel */
+#formBox {
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #2a2a2a;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Botão do formulário */
+#contactForm .btn {
+  background-color: #6a5acd;
+  color: #fff;
+  border: none;
+}
+
+#contactForm .btn:hover {
+  background-color: #7d6fdc;
+}
+
+/* Ajuste para escurecer as caixas de texto do formulário */
+#formBox input,
+#formBox textarea {
+  background-color: #333; 
+  color: #e0e0e0; 
+  border: 1px solid #555; 
+}
+
+#formBox input:focus,
+#formBox textarea:focus {
+  background-color: #444; 
+  border-color: #6a5acd; 
+  color: #fff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(106, 90, 205, 0.5); 
+}
+/* --- Fim: Seção Contato (Formulário) --- */
+
+
+/* --- Início: Seção "Quem Somos" --- */
+/* Layout da seção quem somos com imagem à direita e texto à esquerda */
+#quem-somos-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+/* Fim: Seção "Quem Somos" */
+
+
+/* --- Início: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
+/* Neon divider linha usando <hr> semântica após texto/imagem */
+.neon-divider {
+  width: 100%;
+  height: 4px;
+  margin: 2rem auto;
+  background: #6a5acd;
+  box-shadow: 0 0 10px #6a5acd, 0 0 20px #6a5acd, 0 0 30px #6a5acd;
+  border: none;
+  border-radius: 2px;
+}
+
+/* Listas com bolinhas preenchidas */
+ul li {
+  list-style-type: disc;
+  color: #fff;
+}
+
+/* Alternativa: bolinhas com brilho neon roxo */
+ul li::marker {
+  color: #6a5acd;
+  text-shadow: 0 0 5px #6a5acd;
+}
+
+/* Estilo da imagem do "Quem Somos" com brilho neon suave */
+.neon-box img {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  margin: 0 auto;
+  background-color: #2a2a2a;
+  border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%; 
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* --- Fim: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
+
+/* --- Início: Seção Produto (Como Funciona) --- */
+/* Caixa de imagem com tamanho relativo ao conteúdo e visual suave */
+#produto-info figure {
+  margin: 25px auto 0 auto;
+  padding: 10px;
+  background-color: #2a2a2a ;
+  border-radius: 8px;
+  box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
+  display: inline-block;
+  max-width: 100%;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 7%;
+}
+
+/* Imagem responsiva com ajuste automático */
+#produto-info figure img {
+  width: 100%;
+  height: auto;
+  max-width: 400px;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Legenda com estilo discreto */
+#produto-info figure figcaption {
+  margin-top: 10px;
+  font-style: italic;
+  color: #ccc;
+  text-align: center;
+}
+/* --- Fim: Seção Produto (Como Funciona) --- */
+
