@@ -265,5 +265,31 @@ ul li::marker {
   color: #ccc;
   text-align: center;
 }
+
+/* Container das colunas de depoimentos */
+.depoimentos-colunas {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+/* Cada depoimento individual */
+.depoimentos-colunas article {
+  flex: 1;
+  background-color: #2a2a2a;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito flutuação ao passar o mouse */
+.depoimentos-colunas article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+}
+
+
 /* --- Fim: Seção Produto (Como Funciona) --- */
 
