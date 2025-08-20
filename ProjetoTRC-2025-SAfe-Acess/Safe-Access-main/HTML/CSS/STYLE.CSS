@@ -72,21 +72,23 @@
   /* Fim: Espaçamento de letras para Títulos e Links de Navegação */
 /* --- Fim: Estilos da Barra de Navegação (Navbar) --- */
 
-/* --- Início: Seção Home (Carrossel) --- */
+/* --- Início: Seção Home --- */
   /* Caixa do carousel com sombra e luz neon fraca e responsiva */
   #carouselBox {
     max-width: 960px;
     width: 90%;
     margin: 0 auto;
-    box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
-    border-radius: 8px;
     padding: 10px 10px 1px 10px;
-    background-color: #2a2a2a;
+    background-color: #3b3555; /* tom roxo mais claro, padronizado com cards */
+    border: 2px solid rgba(255, 255, 255, 0.2); /* borda fraca como nos cards */
+    border-radius: 12px; /* padronizado com cards */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05); /* neon fraco padronizado */
     aspect-ratio: 16 / 9;
     display: flex;
     align-items: center;
-    margin-bottom: 7%;
     justify-content: center;
+    margin-bottom: 7%;
+    transition: all 0.3s ease; /* transição suave como nos cards */
   }
 
   /* Carousel imagens padronizadas, centralizadas e com object-fit para evitar distorção */
@@ -94,32 +96,20 @@
     width: 100%;
     height: 100%;
     object-fit: contain;
-    border-radius: 8px;
+    border-radius: 12px; /* borda interna padronizada */
     display: block;
   }
 
-  /* Ajuste: legenda do carrossel com cor cinza escuro para melhor leitura */
+  /* Ajuste: legenda do carrossel com cor lilás suave para padronização com o site */
   .carousel-caption {
-    color: #555555 !important;
+    color: #c1b8e0 !important; /* lilás mais suave, padronizado */
     text-shadow: none !important;
   }
-/* --- Fim: Seção Home (Carrossel) --- */
 
-/* --- Início: Seção Frase de Impacto (abaixo do carrossel) --- */
-  #alimhamento {
-    margin-top: 3rem;
-    text-align: center;
-    font-size: 1.25rem;
-    line-height: 1.6;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0 1rem;
-    margin-bottom: 7%;
-  }
-
+  /* --- Início: Seção Frase de Impacto (abaixo do carrossel) --- */
+  #alinhamento,
   #alinhar {
-    margin-top: 7%;
+    margin-top: 3rem;
     text-align: center;
     font-size: 1.25rem;
     line-height: 1.6;
@@ -135,46 +125,65 @@
     margin-top: 7%;
     margin-bottom: 7%;
   }
-/* --- Fim: Seção Frase de Impacto (abaixo do carrossel) --- */
+
+/* --- Fim: Seção Home --- */
+
 
 /* --- Início: Seção Contato (Formulário) --- */
-  /* Caixa do formulário com mesma estética do carousel */
+  /* Caixa do formulário no estilo dos cards da seção features */
   #formBox {
-    box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
-    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2); /* borda branca fraca */
+    border-radius: 12px; /* mesmo arredondamento dos cards */
+    background-color: #3b3555; /* mesmo fundo dos cards */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05); /* sombra neon leve */
     padding: 20px;
-    background-color: #2a2a2a;
     max-width: 500px;
     margin: 0 auto;
+    transition: all 0.3s ease;
   }
 
-  /* Botão do formulário */
+  #formBox:hover {
+    transform: translateY(-6px); /* efeito hover igual aos cards */
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  /* Botão do formulário no estilo customizado */
   #contactForm .btn {
-    background-color: #6a5acd;
-    color: #fff;
-    border: none;
+    background-color: #3b3555; /* mesma cor do card */
+    color: #ffffff;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    transition: all 0.3s ease;
   }
 
   #contactForm .btn:hover {
-    background-color: #7d6fdc;
+    background-color: #c0c0c0; /* segue padrão do botão custom-gray */
+    color: #000;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
   }
 
-  /* Ajuste para escurecer as caixas de texto do formulário */
+  /* Inputs e textarea com estilo padronizado */
   #formBox input,
   #formBox textarea {
-    background-color: #333;
-    color: #e0e0e0;
-    border: 1px solid #555;
+    background-color: #2f2a44; /* tom próximo ao do card */
+    color: #d8d0ff; /* lilás clarinho (mesmo texto dos cards) */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    width: 100%;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
   }
 
   #formBox input:focus,
   #formBox textarea:focus {
-    background-color: #444;
+    background-color: #3b3555;
     border-color: #6a5acd;
     color: #fff;
     outline: none;
-    box-shadow: 0 0 5px rgba(106, 90, 205, 0.5);
+    box-shadow: 0 0 10px rgba(106, 90, 205, 0.6);
   }
+
 /* --- Fim: Seção Contato (Formulário) --- */
 
 /* --- Início: Seção "Quem Somos" --- */
@@ -186,66 +195,85 @@
     gap: 2rem;
     flex-wrap: wrap;
     margin-bottom: 3rem;
+    letter-spacing: 0.05em; /* aumenta espaçamento entre letras */
   }
+
+  /* --- Início: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
+    /* Neon divider linha usando <hr> semântica após texto/imagem */
+    .neon-divider {
+      width: 100%;
+      height: 4px;
+      margin: 2rem auto;
+      background: #6a5acd;
+      box-shadow: 0 0 10px #6a5acd, 0 0 20px #6a5acd, 0 0 30px #6a5acd;
+      border: none;
+      border-radius: 2px;
+    }
+
+    /* Listas com bolinhas preenchidas */
+    ul li {
+      list-style-type: disc;
+      color: #fff;
+      letter-spacing: 0.03em; /* leve aumento de espaçamento nas listas */
+    }
+
+    /* Alternativa: bolinhas com brilho neon roxo */
+    ul li::marker {
+      color: #6a5acd;
+      text-shadow: 0 0 5px #6a5acd;
+    }
+
+    /* Estilo da imagem do "Quem Somos" com brilho neon suave e caixinha irregular */
+    .neon-box img {
+      width: 100%;
+      height: auto;
+      padding: 10px;
+      margin: 0 auto;
+      background-color: #3b3555; /* padronizado com cards */
+      border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%; /* mantém irregularidade */
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.05); /* neon suave padronizado */
+      border: 2px solid rgba(255, 255, 255, 0.2); /* borda fraca padronizada */
+      transition: transform 0.3s ease, box-shadow 0.3s ease; /* suaviza hover */
+    }
+
+    /* Efeito hover para imagem "Quem Somos" */
+    .neon-box img:hover {
+      transform: translateY(-6px); /* efeito de elevação como nos cards */
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3); /* neon aumenta levemente */
+    }
+  /* --- Fim: Estilos de Elementos Compartilhados (Divisor, Listas) --- */  
 /* --- Fim: Seção "Quem Somos" --- */
-
-/* --- Início: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
-  /* Neon divider linha usando <hr> semântica após texto/imagem */
-  .neon-divider {
-    width: 100%;
-    height: 4px;
-    margin: 2rem auto;
-    background: #6a5acd;
-    box-shadow: 0 0 10px #6a5acd, 0 0 20px #6a5acd, 0 0 30px #6a5acd;
-    border: none;
-    border-radius: 2px;
-  }
-
-  /* Listas com bolinhas preenchidas */
-  ul li {
-    list-style-type: disc;
-    color: #fff;
-  }
-
-  /* Alternativa: bolinhas com brilho neon roxo */
-  ul li::marker {
-    color: #6a5acd;
-    text-shadow: 0 0 5px #6a5acd;
-  }
-
-  /* Estilo da imagem do "Quem Somos" com brilho neon suave */
-  .neon-box img {
-    width: 100%;
-    height: auto;
-    padding: 10px;
-    margin: 0 auto;
-    background-color: #2a2a2a;
-    border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%;
-    box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-  }
-/* --- Fim: Estilos de Elementos Compartilhados (Divisor, Listas) --- */
 
 /* --- Início: Seção Produto (Como Funciona) --- */
   /* Caixa de imagem com tamanho relativo ao conteúdo e visual suave */
   #produto-info figure {
     margin: 25px auto 0 auto;
     padding: 10px;
-    background-color: #2a2a2a;
-    border-radius: 8px;
-    box-shadow: 0 0 15px 3px rgba(255, 255, 255, 0.15);
+    background-color: #3b3555; /* tom roxo mais claro, padronizado */
+    border-radius: 12px; /* padronizado com cards */
+    border: 2px solid rgba(255, 255, 255, 0.2); /* borda fraca como nos cards */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.05); /* neon fraco padronizado */
     display: inline-block;
     max-width: 100%;
     align-items: center;
     justify-content: center;
     margin-bottom: 7%;
+    transition: all 0.3s ease; /* transição suave como nos cards */
+  }
+
+  /* Efeito hover */
+  #produto-info figure:hover {
+    transform: translateY(-6px); /* levanta como nos cards */
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.3); /* neon aumenta levemente */
   }
 
   /* Imagem responsiva com ajuste automático */
   #produto-info figure img {
     width: 100%;
     height: auto;
+    border-radius: 8px; /* borda interna levemente arredondada */
   }
+
 
 /* --- Fim: Seção Produto (Como Funciona) --- */
 
@@ -326,5 +354,15 @@
     background-color: #c0c0c0; /* cinza um pouco mais escuro ao passar o mouse */
     color: #000; /* opcional, muda a cor do texto no hover */
   }
+
+  /*Removendo o marcador de ul e li*/
+  .features ul,
+  .features li {
+    list-style: none; /* remove bullets */
+  }
+  .features li::marker {
+    content: none !important; /* remove o marcador forçado */
+  }
+
 
 /* --- Fim: Seção Aplicativo --- */

@@ -1,0 +1,106 @@
+#chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-family: Arial, sans-serif;
+  z-index: 1000;
+}
+
+#chat-icon {
+  background-color: #3b3555;
+  width: 100px;    /* aumento do tamanho */
+  height: 150x;   /* aumento do tamanho */
+  border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+#chat-icon img {
+  width: 70px;       /* ajustado para caber na caixinha maior */
+  height: 70px;      /* mesmo tamanho da caixinha */
+  object-fit: cover;
+  border-radius: 50% 20% 50% 20% / 30% 50% 20% 50%;
+}
+
+#chat-icon:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+#chat-box {
+  width: 300px;
+  max-height: 400px;
+  background: #3b3555; /* roxo padronizado */
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#chat-box.open {
+  transform: translateY(0);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+#chat-header {
+  background-color: #4b4270; /* tom roxo mais escuro para contraste */
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #ffffff;
+}
+
+#chat-close {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#chat-messages {
+  padding: 10px;
+  height: 250px;
+  overflow-y: auto;
+  background: #2f2a45; /* fundo escuro para mensagens */
+  flex-grow: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#chat-messages .message {
+  margin-bottom: 10px;
+  padding: 5px 8px;
+  border-radius: 8px;
+}
+
+#chat-messages .user {
+  text-align: right;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.1); /* leve contraste */
+}
+
+#chat-messages .bot {
+  text-align: left;
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+#chat-input {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #2f2a45;
+  color: #ffffff;
+}
+
