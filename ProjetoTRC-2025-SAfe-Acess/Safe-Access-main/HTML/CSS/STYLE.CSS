@@ -313,4 +313,18 @@
       padding-right: 1rem;
     }
   }
+
+  /* Configurando botão de Baixar */
+  .custom-gray {
+  background-color: #333; /* cinza claro */
+  color: #d9d9d9; /* cor do texto */
+  border: none; /* remove a borda padrão do botão */
+  transition: background-color 0.3s; /* suaviza a transição do hover */
+  }
+
+  .custom-gray:hover {
+    background-color: #c0c0c0; /* cinza um pouco mais escuro ao passar o mouse */
+    color: #000; /* opcional, muda a cor do texto no hover */
+  }
+
 /* --- Fim: Seção Aplicativo --- */
