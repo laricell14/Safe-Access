@@ -64,8 +64,24 @@
 
 #chat-close {
   cursor: pointer;
-  font-size: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #3b3555 ;
+  background-color: #ffffff; /* mesma paleta do restante */
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.3s ease, transform 0.2s ease;
 }
+
+#chat-close:hover {
+  background-color: #a9a4c4; /* tom mais claro para hover */
+  transform: scale(1.1);
+}
+
 
 #chat-messages {
   padding: 10px;

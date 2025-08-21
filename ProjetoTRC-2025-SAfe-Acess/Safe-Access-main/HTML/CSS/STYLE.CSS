@@ -13,7 +13,7 @@
       /* Fundo escuro com gradiente roxo suave para profundidade */
       background-repeat: no-repeat;
       background-attachment: fixed;
-      color: #e0e0e0;
+      color: #e0e0e0 !important;
       display: flex;
       flex-direction: column;
       min-height: 100vh;
@@ -287,12 +287,12 @@
 
   /* Cabeçalho da seção */
   .features header h2 {
-    color: #e0d7ff; /* lilás claro */
+    color: #e0e0e0; /* lilás claro */
     font-weight: 600;
   }
 
   .features header p {
-    color: #c1b8e0; /* lilás mais suave */
+    color: #e0e0e0 !important; /* lilás mais suave */
   }
 
   /* Lista de cards */
