@@ -131,9 +131,15 @@ function carregarEstadoPortao() {
   }
 }
 
+// BOTOES 
+let sistemaTravado = false;
+
 const abrirBtn = document.getElementById('abrir-btn');
 if (abrirBtn) {
   abrirBtn.addEventListener('click', () => {
+
+    fetch('/abrir'); 
+
     atualizarCardPortao('Aberto', 'open');
     salvarEstadoPortao('Aberto', 'open');
     registrarNotificacao('Portão aberto', 'success');
@@ -143,6 +149,9 @@ if (abrirBtn) {
 const fecharBtn = document.getElementById('fechar-btn');
 if (fecharBtn) {
   fecharBtn.addEventListener('click', () => {
+
+    fetch('/fechar'); 
+
     atualizarCardPortao('Fechado', 'closed');
     salvarEstadoPortao('Fechado', 'closed');
     registrarNotificacao('Portão fechado', 'danger');
@@ -152,9 +161,30 @@ if (fecharBtn) {
 const travarBtn = document.getElementById('travar-btn');
 if (travarBtn) {
   travarBtn.addEventListener('click', () => {
-    atualizarCardPortao('Travado', 'locked');
-    salvarEstadoPortao('Travado', 'locked');
-    registrarNotificacao('Portão travado', 'warning');
+
+    if (!sistemaTravado) {
+
+      fetch('/travar'); 
+
+      atualizarCardPortao('Travado', 'locked');
+      salvarEstadoPortao('Travado', 'locked');
+      registrarNotificacao('Portão travado', 'warning');
+
+      travarBtn.innerHTML = '<i class="bi bi-unlock"></i> Destravar Portão'; // >>> NOVO
+      sistemaTravado = true; 
+
+    } else {
+
+      fetch('/destravar'); 
+
+      atualizarCardPortao('Fechado', 'closed');
+      salvarEstadoPortao('Fechado', 'closed');
+      registrarNotificacao('Portão destravado', 'success');
+
+      travarBtn.innerHTML = '<i class="bi bi-lock"></i> Travar Portão'; // >>> NOVO
+      sistemaTravado = false; 
+    }
+
   });
 }
 
