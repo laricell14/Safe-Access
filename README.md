@@ -1,4 +1,4 @@
-A safe Access é um projeto que desenvolvemos para o TCC do curso de Redes para computadores da Fatec Osasco.
+A Aafe Access é um projeto que desenvolvemos para o TCC do curso de Redes para computadores da Fatec Osasco.
 
 Focada em otimizar o projeto do Dogflap a Safe Acces nasce para unificar as funcionalidas Web deste projeto que visa a facilidade de acesso de animais em espaços residências e comercias.
 
